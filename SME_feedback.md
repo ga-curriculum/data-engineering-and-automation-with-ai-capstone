@@ -1,4 +1,4 @@
-# SME Feedback: Data Platform Capstone (Lessons 15-16)
+# SME Feedback: Data Platform Capstone
 
 **Reviewer:** SME  
 **Date:** 2026-02-12  
@@ -60,7 +60,7 @@ This will significantly reduce instructor support burden during the lab.
 
 ---
 
-## Concerns (For Curriculum Team Decision)
+## Concerns
 
 ### Concern 1: Lab Duration vs Scope Mismatch
 
@@ -96,22 +96,7 @@ This allows students to focus on integration rather than setup.
 
 ---
 
-### Concern 3: Session 16 Not Defined
-
-**Issue:** The materials reference "Final Presentation" in Session 16, but there is no Session 16 README or instructor guide. Presentation requirements are buried in the Session 15 wrap-up section.
-
-**Risk:** Students and instructors may be unclear on:
-- How Session 16 is structured (all presentations? Feedback time?)
-- Exact timing per student (7 minutes mentioned, but with how many students?)
-- Grading rubric details
-
-**Recommendation:** Either:
-- Create a separate Session 16 document, OR
-- Rename this as "Sessions 15-16: Capstone Workshop & Presentations" with clear day-by-day breakdown
-
----
-
-### Concern 4: Missing Sample Deliverables
+### Concern 3: Missing Sample Deliverables
 
 **Issue:** Students are asked to submit:
 - GitHub repository with code, Docker Compose, Terraform, README
@@ -129,7 +114,7 @@ But no examples of "good" deliverables are provided.
 
 ---
 
-### Concern 5: API Key Dependency
+### Concern 4: API Key Dependency
 
 **Issue:** The lab requires OpenAI or Anthropic API keys for the RAG component. The instructor guide mentions "open-source" as an alternative but provides no specific guidance.
 
@@ -142,7 +127,7 @@ But no examples of "good" deliverables are provided.
 
 ---
 
-### Concern 6: Architecture Diagram is ASCII Only
+### Concern 5: Architecture Diagram is ASCII Only
 
 **Issue:** The workflow diagram is functional but basic ASCII art. For a capstone presentation, students need to create proper visual diagrams.
 
@@ -178,7 +163,6 @@ The session breakdown totals 120 minutes, but the instructor guide's detailed fl
 - [x] Instructor troubleshooting guidance excellent
 - [x] Evaluation criteria defined
 - [ ] Starter code provided (MISSING)
-- [ ] Session 16 structure defined (MISSING)
 - [ ] Sample deliverables provided (MISSING)
 
 **Status:** Approved with Recommendations
@@ -199,7 +183,6 @@ Lessons 15-16 successfully culminate the course by challenging students to integ
 
 **Key gaps to consider addressing:**
 - No starter code (students build from scratch)
-- Session 16 structure undefined
 - No sample deliverables for reference
 - API key dependency without clear fallback
 
