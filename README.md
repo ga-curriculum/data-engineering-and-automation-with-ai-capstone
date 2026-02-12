@@ -360,13 +360,13 @@ Review your DataMart Platform. Identify one potential **security risk** (e.g., p
 
 ### Final Presentation Requirements
 
-Your presentation should cover:
+Your presentation should cover (7 min):
 
-1. **Problem Statement** (3 min): Business problem, users, pain points
-2. **Architecture** (5 min): High-level diagram, component breakdown, technology choices
-3. **Implementation** (7 min): Live demo or video (RAG answering questions, feature retrieval, monitoring dashboard)
-4. **Production Readiness** (3 min): Performance metrics, cost analysis, security considerations
-5. **Q&A** (2 min)
+1. **Problem Statement**: Business problem, users, pain points
+2. **Architecture**: High-level diagram, component breakdown, technology choices
+3. **Implementation**: Live demo or video (RAG answering questions, feature retrieval, monitoring dashboard)
+4. **Production Readiness**: Performance metrics, cost analysis, security considerations
+5. **Q&A**
 
 ### Deliverables
 
@@ -374,7 +374,7 @@ Submit before final presentation:
 
 1. **GitHub Repository:** Code, Docker Compose, Terraform configs, README
 2. **Documentation:** Architecture diagram, API docs, deployment guide, runbook
-3. **Presentation Deck:** 10-15 slides (PDF format)
+3. **Presentation Deck:** 5-10 slides (PDF format)
 
 ### Evaluation Criteria
 
