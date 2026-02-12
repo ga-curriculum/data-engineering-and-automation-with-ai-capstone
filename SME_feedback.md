@@ -1,7 +1,7 @@
-# SME Feedback: Data Platform Capstone (Lessons 15-16)
+# SME Feedback: Data Platform Capstone
 
 **Reviewer:** SME  
-**Date:** 2025-01-29  
+**Date:** 2026-02-12  
 **Status:** Approved — All Concerns Addressed
 
 ---
